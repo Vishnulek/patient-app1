@@ -1,8 +1,10 @@
 import React from 'react'
+import Navbar from './Navbar'
 
 const Viewall = () => {
     return (
         <div>
+            <Navbar />
             <div className="container">
                 <div className="row">
                     <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
@@ -121,12 +123,12 @@ const Viewall = () => {
 
                                 <div class="card">
                                     <div class="card-header">
-
+                                        Ambili
                                     </div>
                                     <ul class="list-group list-group-flush">
-                                        <li class="list-group-item"></li>
-                                        <li class="list-group-item"></li>
-                                        <li class="list-group-item"></li>
+                                        <li class="list-group-item">5254136984</li>
+                                        <li class="list-group-item">Female</li>
+                                        <li class="list-group-item">4 august 2000</li>
                                     </ul>
                                 </div>
 
